@@ -37,36 +37,36 @@
  "on_dinh": {
   "san_pham": "autokitx",
   "kenh": "on_dinh",
-  "phien_ban": "1.2.17",
+  "phien_ban": "1.2.18",
   "bat_buoc": false,
-  "luc": "2026-12-14 11:33:17",
-  "ghi_chu": "Bản 1.2.17 — cải tiến ổn định và tính năng.",
+  "luc": "2026-12-14 16:53:58",
+  "ghi_chu": "Bản 1.2.18 — cải tiến ổn định và tính năng.",
   "tep": [
    {
     "ten": "AutoKitx.exe",
-    "bam": "68610198b2f0e791e14997363415975497ba5626ab44c30959b52087399f7b0c",
-    "kich_thuoc": 47105024,
-    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.17/AutoKitx.exe"
+    "bam": "0a644782dc3de98d0cf6dc884f41330fc8bfe88eefebca0450f10f80f9420fc0",
+    "kich_thuoc": 47139840,
+    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.18/AutoKitx.exe"
    },
    {
     "ten": "AutoKitx_CapNhat.exe",
-    "bam": "d9f1d7e5a5769482774a1ebfdc01b681d3ab84201c4c245d6e9f775d82129644",
-    "kich_thuoc": 7474176,
-    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.17/AutoKitx_CapNhat.exe"
+    "bam": "dd7dbf7a3e03e2983806f3d744a1ef16c002b005732092e3784582211a81542d",
+    "kich_thuoc": 7537664,
+    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.18/AutoKitx_CapNhat.exe"
    },
    {
     "ten": "AutoKitx_HuongDan.txt",
     "bam": "07241ee95d6076dec09da0103b293cd4f9f4e1a16380c13aac72ae7857f3bffe",
     "kich_thuoc": 21483,
-    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.17/AutoKitx_HuongDan.txt"
+    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.18/AutoKitx_HuongDan.txt"
    },
    {
     "ten": "AutoKitx_CaiDat.bat",
     "bam": "acea8cb3fcc23c82b6b7340d522f9154e966d3cc9b9a6bdc50464afb57481804",
     "kich_thuoc": 5742,
-    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.17/AutoKitx_CaiDat.bat"
+    "url": "https://github.com/AutoKitx/autokitx-files/releases/download/v1.2.18/AutoKitx_CaiDat.bat"
    }
   ],
-  "chu_ky": "S6j1Jxx20pEzkyrtDYzl1AV1G0XyWhLtHIZwJ4HrfOV1yLQd749SQ439sTgdIjC9Eh+28ZlTw07cb+/YFpjIDw=="
+  "chu_ky": "NWTlpnCQc3JEKkptT8nEpk20AOzS9g5oxzIRXHTqRfJkJ07faFt3EpNomndVAS12+u0P2uMeAsHDnhlPsfGkCw=="
  }
 }
